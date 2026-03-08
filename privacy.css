@@ -1,0 +1,252 @@
+* {
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+.container {
+    width: 100vw;
+    height: 100vh;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+
+.logo {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    background-color: black;
+    align-items: center;
+    position: sticky;
+    height: 8%;
+    top: 0vh;
+    left: 0vw;
+    font-size: 1.2rem;
+    overflow-x: visible;
+    color: white;
+    padding: .3% 2%;
+    z-index: 1;
+}
+
+nav a:hover {
+    opacity: .7;
+}
+
+.nav-cont {
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-login {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.fa-circle-user {
+    height: fit-content;
+    width: fit-content;
+    font-size: 1.5rem;
+}
+
+h1 {
+    font-size: 3rem;
+    padding: 50px 0px 30px;
+    text-align: center;
+
+}
+
+header {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 0% 33%;
+}
+
+.cont {
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 5% 0% 10%;
+}
+
+p {
+    font-size: 1.2rem;
+    line-height: 1.5rem;
+}
+
+.footer-container {
+    width: 100%;
+    background-color: black;
+    color: white;
+
+}
+
+.author {
+    font-size: 2.5rem;
+    padding: 5% 8% 0%;
+    text-align: center;
+    width: 100%;
+}
+
+.footer1 {
+    display: flex;
+    flex-direction: row;
+    padding: 5% 8%;
+    /* gap: 40%; */
+    justify-content: space-evenly;
+}
+
+.address {
+    display: flex;
+    flex-direction: column;
+}
+
+.social-media {
+    font-size: 1.5rem;
+    display: flex;
+    gap: 2rem;
+    padding-top: 12%;
+}
+
+.footer a {
+    color: white;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+}
+
+.policy {
+    display: flex;
+    gap: .5rem;
+    flex-direction: column;
+}
+
+.copy-rights {
+    padding: 1% 20% 2% 40%;
+}
+
+footer a {
+    text-decoration: underline;
+    color: white;
+}
+.mail{
+    color: rgb(111,180,241);
+}
+@media screen and (max-width:1024px){
+    header{
+        width: 90%;
+        padding: 0 10%;
+    }
+    header p{
+        width: 100%;
+    }
+}
+@media screen and (max-width:768px){
+    body{
+        overflow-x: hidden;
+    }
+    html {
+        font-size: .8rem;
+    }
+
+    .nav-login {
+        margin-top: 10px;
+    }
+    nav {
+        position: static;
+        width: 100%;
+    }
+    header p{
+        width: 90%;
+    }
+    header{
+        width: 100%;
+        padding: 10%;
+    }
+    .nav-cont{
+        font-size: 1rem;
+        gap: 20px !important;
+    }
+
+    }
+    @media screen and (max-width:425px){
+        html{
+            font-size: .8rem;
+        }
+        h1{
+            font-size: 35px !important;
+        }
+        p{
+            font-size: 1rem;
+        }
+        nav{
+            flex-direction: row;
+            position: static;
+        }
+        .nav-login p {
+            display: none;
+        }
+        .nav-login{
+            font-size: 30px;
+            margin-top: 10px;
+        }
+        .nav-cont {
+            gap: 2px;
+        }
+        
+        .logo{
+            flex-direction: column;
+        }
+        header{
+            width: 100%;
+            padding: 10%;
+        }
+        .footer1 {
+            flex-direction: column;
+            text-align: center;
+        }
+        .social-media {
+            gap: 10px;
+            padding: 5% 45%;
+        }
+        .fa-circle-user {
+            font-size: 2.5rem;
+        }
+        
+    }
+    @media screen and (max-width:375px){
+        html{
+            font-size: .7rem;
+        }
+        nav {
+            flex-direction: column;
+            gap: 20px;
+            height: 170px;
+            padding-bottom: 20px;
+        }
+    }
+    @media screen and (max-width:320px){
+        .container{
+           min-width: 100%;
+            min-height: 100%;
+        }
+    }

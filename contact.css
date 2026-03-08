@@ -1,0 +1,338 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+.logo {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    background-color: black;
+    align-items: center;
+    position: fixed;
+    /* height: 10%; */
+    top: 0vh;
+    left: 0vw;
+    font-size: 1.2rem;
+    overflow-x: visible;
+    color: white;
+    padding: 1% 2%;
+    width: 100%;
+}
+
+nav a:hover {
+    opacity: .7;
+}
+
+.nav-cont {
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-login {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.fa-circle-user {
+    height: fit-content;
+    width: fit-content;
+    font-size: 1.5rem;
+}
+
+header {
+    margin-top: 8%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+header h1 {
+    font-size: 4rem;
+}
+
+header p {
+    width: 30%;
+    text-align: center;
+    font-size: 1rem;
+}
+
+.contact {
+    display: flex;
+    flex-direction: column;
+    padding-left: 30%;
+    margin-bottom: 12%;
+}
+
+.row1 {
+    display: flex;
+    flex-direction: row;
+    gap: 1%;
+}
+
+.name {
+    margin-top: 6%;
+    display: flex;
+    flex-direction: column;
+    width: 30%;
+    /* justify-content: center; */
+}
+
+
+.name1 {
+    width: 30%;
+    margin-top: 6%;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+
+}
+
+.int {
+    margin-right: 1%;
+    width: 99%;
+    padding: 4%;
+    margin: 5% 0%;
+}
+
+.int-name::after {
+    content: "*";
+    color: red;
+}
+
+.int-name1::after {
+    content: "*";
+    color: red;
+}
+
+.int2 {
+    margin: 1% 1% 1% 0%;
+    width: 61%;
+    padding: 1%;
+    /* margin-bottom: 1%; */
+}
+
+.email::after {
+    content: "*";
+    color: red;
+}
+
+#long-ans {
+    width: 61%;
+    margin: 1% 1% 1% 0%;
+}
+
+.sub {
+    background-color: black;
+    color: white;
+    height: fit-content;
+    width: 61%;
+    padding: 1%;
+    font-size: 1rem;
+    border: 1px solid black;
+
+}
+
+.sub:hover {
+    background-color: white;
+    color: black;
+    border: 1px solid black;
+    cursor: pointer;
+}
+
+.footer-container {
+    width: 100%;
+    background-color: black;
+    color: white;
+
+}
+input{
+    font-size: 20px;
+}
+.author {
+    font-size: 2.5rem;
+    padding: 5% 8% 0%;
+    text-align: center;
+    width: 100%;
+}
+
+.footer1 {
+    display: flex;
+    flex-direction: row;
+    padding: 5% 8%;
+    justify-content: space-evenly;
+}
+
+.address {
+    display: flex;
+    flex-direction: column;
+}
+
+.social-media {
+    font-size: 1.5rem;
+    display: flex;
+    gap: 2rem;
+    padding-top: 12%;
+}
+
+footer a {
+    color: white;
+}
+
+.policy {
+    display: flex;
+    gap: .5rem;
+    flex-direction: column;
+}
+
+.copy-rights {
+    padding: 1% 20% 2% 40%;
+}
+
+.copy-rights a {
+    text-decoration: underline;
+    color: white;
+}
+
+@media screen and (max-width:768px) {
+    body {
+        overflow-x: hidden;
+    }
+
+    html {
+        font-size: .8rem;
+    }
+    
+    .nav-login {
+        margin-top: 10px;
+    }
+
+    nav {
+        position: static;
+        width: 100%;
+    }
+
+    .nav-cont {
+        font-size: 1rem;
+        gap: 20px !important;
+    }
+    .contact{
+        padding-left: 30%;
+        width: 768px;
+    }
+}
+
+@media screen and (max-width:425px) {
+    html {
+        font-size: .8rem;
+    }
+
+    h1 {
+        font-size: 35px !important;
+    }
+
+    p {
+        font-size: 1rem;
+    }
+
+    nav {
+        padding: 1rem;
+    }
+
+    .nav-login {
+        margin-top: 10px;
+    }
+
+    .nav-login p {
+        display: none;
+    }
+
+    .fa-circle-user {
+        font-size: 2.5rem;
+    }
+
+    nav {
+        position: static;
+    }
+    header p{
+        width: 50%;
+    }
+
+    .nav-cont {
+        font-size: 1rem;
+        gap: 10px !important;
+    }
+
+    .logo {
+        flex-direction: column;
+    }
+
+    .nav-cont {
+        gap: 2px;
+    }
+    .contact{
+        padding-bottom: 40px;
+        width: 100%;
+        padding-left: 25%;
+    }
+}
+
+@media screen and (max-width:375px) {
+    html {
+        font-size: .8rem;
+    }
+
+    h1 {
+        font-size: 35px !important;
+    }
+
+    p {
+        font-size: 1rem;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-login p {
+        display: none;
+    }
+
+    .nav-login {
+        font-size: 30px;
+    }
+
+    .logo {
+        flex-direction: column;
+    }
+
+    header p {
+        width: 50%;
+    }
+
+    .footer1 {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .social-media {
+        gap: 10px;
+        padding: 5% 45%;
+    }
+
+}
